@@ -1,0 +1,24 @@
+.card{
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 550px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #ddebf8;
+    color: #2b2829;
+    border-bottom: 5px solid #d8cefe;
+}
+
+body{
+    margin: 50px;
+}
+
+img{
+    width: 200px;
+}
+
+.red-border{
+    border: 1px solid red;
+}
+
